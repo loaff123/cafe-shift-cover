@@ -143,15 +143,26 @@ test('keyboard controls, staff details and all three downloads', async ({ page }
   }
 })
 
-test('public source and README link back to the live demo', async ({ page, baseURL }) => {
+test('public source and README link back to the live demo', async ({ page, baseURL, isMobile }) => {
   test.skip(!process.env.DEMO_URL, 'Requires a public GitHub Pages deployment')
   const opening = page.waitForEvent('popup')
   await page.getByRole('link', { name: 'View source on GitHub' }).click()
   const repo = await opening
   await expect(repo).toHaveURL(sourceURL)
+  // GitHub replaces the initial README during hydration. Let the rendered
+  // article and its image settle before targeting the small mobile link.
+  await repo.waitForLoadState('load')
+  const screenshot = repo.locator('article img[alt^="Weekly roster"]').first()
   const back = repo.locator(`article a[href="${baseURL}"]`).first()
-  await expect(back).toBeVisible({ timeout: 20_000 })
+  await expect(async () => {
+    await screenshot.scrollIntoViewIfNeeded({ timeout: 3000 })
+    await expect(screenshot).toBeVisible()
+    expect(await screenshot.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+    await back.scrollIntoViewIfNeeded({ timeout: 3000 })
+    await expect(back).toBeInViewport({ ratio: 1 })
+  }).toPass({ timeout: 20_000 })
   const demo = Promise.race([repo.waitForEvent('popup'), repo.waitForURL(baseURL!).then(() => repo)])
-  await back.click()
+  if (isMobile) await back.tap()
+  else await back.click()
   await expect((await demo).getByRole('button', { name: 'Call in sick' })).toBeVisible()
 })
