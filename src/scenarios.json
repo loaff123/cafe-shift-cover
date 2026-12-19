@@ -1,0 +1,1133 @@
+{
+  "weekStart": "2026-07-13",
+  "periods": [
+    {
+      "start": "07:00",
+      "end": "11:00"
+    },
+    {
+      "start": "16:00",
+      "end": "20:00"
+    }
+  ],
+  "hoursPerShift": 4,
+  "demand": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "staff": [
+    {
+      "id": "mia",
+      "name": "Mia",
+      "skills": [
+        "barista"
+      ],
+      "rate": 3000,
+      "target": 3,
+      "cap": 3,
+      "available": [
+        0,
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "skills": [
+        "barista"
+      ],
+      "rate": 3400,
+      "target": 2,
+      "cap": 4,
+      "available": [
+        2,
+        4,
+        7,
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "amara",
+      "name": "Amara",
+      "skills": [
+        "barista"
+      ],
+      "rate": 3200,
+      "target": 3,
+      "cap": 3,
+      "available": [
+        0,
+        1,
+        5,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji",
+      "skills": [
+        "barista"
+      ],
+      "rate": 3300,
+      "target": 3,
+      "cap": 3,
+      "available": [
+        3,
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "skills": [
+        "barista"
+      ],
+      "rate": 3100,
+      "target": 3,
+      "cap": 3,
+      "available": [
+        1,
+        2,
+        6,
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "isla",
+      "name": "Isla",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2600,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        0,
+        4,
+        6,
+        9,
+        11
+      ]
+    },
+    {
+      "id": "nico",
+      "name": "Nico",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2700,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        1,
+        5,
+        7,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "jia",
+      "name": "Jia",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        0,
+        2,
+        5,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 3,
+      "available": [
+        2,
+        4,
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "luis",
+      "name": "Luis",
+      "skills": [
+        "floor"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        0,
+        3,
+        5,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "ravi",
+      "name": "Ravi",
+      "skills": [
+        "kitchen"
+      ],
+      "rate": 2800,
+      "target": 4,
+      "cap": 5,
+      "available": [
+        0,
+        2,
+        4,
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "cleo",
+      "name": "Cleo",
+      "skills": [
+        "kitchen"
+      ],
+      "rate": 2800,
+      "target": 4,
+      "cap": 4,
+      "available": [
+        1,
+        3,
+        5,
+        9,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "finn",
+      "name": "Finn",
+      "skills": [
+        "kitchen"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "tess",
+      "name": "Tess",
+      "skills": [
+        "kitchen"
+      ],
+      "rate": 2800,
+      "target": 3,
+      "cap": 4,
+      "available": [
+        0,
+        3,
+        6,
+        7,
+        11,
+        13
+      ]
+    }
+  ],
+  "sickId": "mia",
+  "sickSlot": 10,
+  "frozen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ortoolsVersion": "9.14.6206",
+  "normal": {
+    "status": "OPTIMAL",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "luis"
+      ],
+      [
+        "amara",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "jia",
+        "zara"
+      ],
+      [
+        "kenji",
+        "luis",
+        "cleo"
+      ],
+      [
+        "mia",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "nico",
+        "luis"
+      ],
+      [
+        "noah",
+        "finn",
+        "tess"
+      ],
+      [
+        "leo",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "zara",
+        "ravi"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "mia",
+        "nico",
+        "jia",
+        "finn"
+      ],
+      [
+        "kenji",
+        "isla",
+        "cleo",
+        "tess"
+      ],
+      [
+        "amara",
+        "jia",
+        "ravi",
+        "finn"
+      ],
+      [
+        "leo",
+        "zara",
+        "cleo",
+        "tess"
+      ]
+    ],
+    "absences": [],
+    "stages": [
+      {
+        "name": "wages",
+        "status": "OPTIMAL",
+        "value": 532000,
+        "bound": 532000.0,
+        "limit": 10
+      },
+      {
+        "name": "deviation",
+        "status": "OPTIMAL",
+        "value": 4,
+        "bound": 4.0,
+        "limit": 10
+      }
+    ],
+    "valid": true,
+    "errors": [],
+    "uncovered": [],
+    "shortages": [],
+    "counts": {
+      "mia": 3,
+      "leo": 2,
+      "amara": 3,
+      "kenji": 3,
+      "noah": 3,
+      "isla": 4,
+      "nico": 4,
+      "jia": 3,
+      "sam": 3,
+      "zara": 3,
+      "luis": 3,
+      "ravi": 3,
+      "cleo": 3,
+      "finn": 3,
+      "tess": 3
+    },
+    "assignments": 46,
+    "hours": 184,
+    "wages": 532000,
+    "deviation": 4
+  },
+  "gap": {
+    "status": "INCOMPLETE",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "luis"
+      ],
+      [
+        "amara",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "jia",
+        "zara"
+      ],
+      [
+        "kenji",
+        "luis",
+        "cleo"
+      ],
+      [
+        "mia",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "nico",
+        "luis"
+      ],
+      [
+        "noah",
+        "finn",
+        "tess"
+      ],
+      [
+        "leo",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "zara",
+        "ravi"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "nico",
+        "jia",
+        "finn"
+      ],
+      [
+        "kenji",
+        "isla",
+        "cleo",
+        "tess"
+      ],
+      [
+        "amara",
+        "jia",
+        "ravi",
+        "finn"
+      ],
+      [
+        "leo",
+        "zara",
+        "cleo",
+        "tess"
+      ]
+    ],
+    "absences": [
+      {
+        "id": "mia",
+        "slot": 10
+      }
+    ],
+    "stages": [],
+    "valid": false,
+    "errors": [],
+    "uncovered": [
+      10
+    ],
+    "shortages": [
+      {
+        "slot": 10,
+        "missingStaff": 1,
+        "missingBaristas": 1
+      }
+    ],
+    "counts": {
+      "mia": 2,
+      "leo": 2,
+      "amara": 3,
+      "kenji": 3,
+      "noah": 3,
+      "isla": 4,
+      "nico": 4,
+      "jia": 3,
+      "sam": 3,
+      "zara": 3,
+      "luis": 3,
+      "ravi": 3,
+      "cleo": 3,
+      "finn": 3,
+      "tess": 3
+    },
+    "assignments": 45,
+    "hours": 180,
+    "wages": null,
+    "deviation": null
+  },
+  "cover": {
+    "status": "OPTIMAL",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "luis"
+      ],
+      [
+        "amara",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "jia",
+        "zara"
+      ],
+      [
+        "kenji",
+        "luis",
+        "cleo"
+      ],
+      [
+        "mia",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "nico",
+        "luis"
+      ],
+      [
+        "noah",
+        "finn",
+        "tess"
+      ],
+      [
+        "leo",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "zara",
+        "ravi"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "leo",
+        "nico",
+        "jia",
+        "finn"
+      ],
+      [
+        "kenji",
+        "isla",
+        "cleo",
+        "tess"
+      ],
+      [
+        "amara",
+        "jia",
+        "ravi",
+        "finn"
+      ],
+      [
+        "leo",
+        "zara",
+        "cleo",
+        "tess"
+      ]
+    ],
+    "absences": [
+      {
+        "id": "mia",
+        "slot": 10
+      }
+    ],
+    "stages": [
+      {
+        "name": "changes",
+        "status": "OPTIMAL",
+        "value": 2,
+        "bound": 2.0,
+        "limit": 10
+      },
+      {
+        "name": "wages",
+        "status": "OPTIMAL",
+        "value": 533600,
+        "bound": 533600.0,
+        "limit": 10
+      },
+      {
+        "name": "deviation",
+        "status": "OPTIMAL",
+        "value": 6,
+        "bound": 6.0,
+        "limit": 10
+      }
+    ],
+    "valid": true,
+    "errors": [],
+    "uncovered": [],
+    "shortages": [],
+    "counts": {
+      "mia": 2,
+      "leo": 3,
+      "amara": 3,
+      "kenji": 3,
+      "noah": 3,
+      "isla": 4,
+      "nico": 4,
+      "jia": 3,
+      "sam": 3,
+      "zara": 3,
+      "luis": 3,
+      "ravi": 3,
+      "cleo": 3,
+      "finn": 3,
+      "tess": 3
+    },
+    "assignments": 46,
+    "hours": 184,
+    "wages": 533600,
+    "deviation": 6,
+    "changes": {
+      "additions": [
+        {
+          "slot": 10,
+          "id": "leo"
+        }
+      ],
+      "removals": [
+        {
+          "slot": 10,
+          "id": "mia"
+        }
+      ],
+      "changedShifts": [
+        10
+      ],
+      "affectedPeople": [
+        "leo",
+        "mia"
+      ]
+    }
+  },
+  "noCover": {
+    "status": "INFEASIBLE",
+    "roster": null,
+    "valid": false,
+    "wages": null,
+    "deviation": null,
+    "assignments": null,
+    "hours": null,
+    "stages": [
+      {
+        "name": "changes",
+        "status": "INFEASIBLE",
+        "value": null,
+        "bound": null,
+        "limit": 10
+      }
+    ],
+    "absences": [
+      {
+        "id": "amara",
+        "slot": 10
+      },
+      {
+        "id": "kenji",
+        "slot": 10
+      },
+      {
+        "id": "leo",
+        "slot": 10
+      },
+      {
+        "id": "mia",
+        "slot": 10
+      },
+      {
+        "id": "noah",
+        "slot": 10
+      }
+    ],
+    "shortages": [
+      {
+        "slot": 10,
+        "missingStaff": 1,
+        "missingBaristas": 1
+      }
+    ],
+    "uncovered": [
+      10
+    ]
+  },
+  "greedy": {
+    "status": "INCOMPLETE",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "jia"
+      ],
+      [
+        "amara",
+        "nico",
+        "cleo"
+      ],
+      [
+        "noah",
+        "jia",
+        "ravi"
+      ],
+      [
+        "mia",
+        "cleo",
+        "luis"
+      ],
+      [
+        "leo",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "cleo",
+        "jia"
+      ],
+      [
+        "noah",
+        "isla",
+        "finn"
+      ],
+      [
+        "leo",
+        "luis",
+        "sam"
+      ],
+      [
+        "noah",
+        "finn",
+        "jia"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "mia",
+        "finn",
+        "luis",
+        "zara"
+      ],
+      [
+        "kenji",
+        "nico",
+        "cleo",
+        "ravi"
+      ],
+      [
+        "amara",
+        "finn",
+        "sam"
+      ],
+      [
+        "leo",
+        "nico",
+        "luis",
+        "tess"
+      ]
+    ],
+    "absences": [],
+    "stages": [],
+    "valid": false,
+    "errors": [],
+    "uncovered": [
+      12
+    ],
+    "shortages": [
+      {
+        "slot": 12,
+        "missingStaff": 1,
+        "missingBaristas": 0
+      }
+    ],
+    "counts": {
+      "mia": 3,
+      "leo": 3,
+      "amara": 3,
+      "kenji": 2,
+      "noah": 3,
+      "isla": 4,
+      "nico": 3,
+      "jia": 4,
+      "sam": 3,
+      "zara": 1,
+      "luis": 4,
+      "ravi": 3,
+      "cleo": 4,
+      "finn": 4,
+      "tess": 1
+    },
+    "assignments": 45,
+    "hours": 180,
+    "wages": null,
+    "deviation": null
+  },
+  "greedyCover": {
+    "status": "COMPLETE",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "luis"
+      ],
+      [
+        "amara",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "jia",
+        "zara"
+      ],
+      [
+        "kenji",
+        "luis",
+        "cleo"
+      ],
+      [
+        "mia",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "nico",
+        "luis"
+      ],
+      [
+        "noah",
+        "finn",
+        "tess"
+      ],
+      [
+        "leo",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "zara",
+        "ravi"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "nico",
+        "jia",
+        "finn",
+        "leo"
+      ],
+      [
+        "kenji",
+        "isla",
+        "cleo",
+        "tess"
+      ],
+      [
+        "amara",
+        "jia",
+        "ravi",
+        "finn"
+      ],
+      [
+        "leo",
+        "zara",
+        "cleo",
+        "tess"
+      ]
+    ],
+    "absences": [
+      {
+        "id": "mia",
+        "slot": 10
+      }
+    ],
+    "stages": [],
+    "valid": true,
+    "errors": [],
+    "uncovered": [],
+    "shortages": [],
+    "counts": {
+      "mia": 2,
+      "leo": 3,
+      "amara": 3,
+      "kenji": 3,
+      "noah": 3,
+      "isla": 4,
+      "nico": 4,
+      "jia": 3,
+      "sam": 3,
+      "zara": 3,
+      "luis": 3,
+      "ravi": 3,
+      "cleo": 3,
+      "finn": 3,
+      "tess": 3
+    },
+    "assignments": 46,
+    "hours": 184,
+    "wages": 533600,
+    "deviation": 6,
+    "changes": {
+      "additions": [
+        {
+          "slot": 10,
+          "id": "leo"
+        }
+      ],
+      "removals": [
+        {
+          "slot": 10,
+          "id": "mia"
+        }
+      ],
+      "changedShifts": [
+        10
+      ],
+      "affectedPeople": [
+        "leo",
+        "mia"
+      ]
+    }
+  },
+  "greedyNoCover": {
+    "status": "INCOMPLETE",
+    "roster": [
+      [
+        "mia",
+        "isla",
+        "luis"
+      ],
+      [
+        "amara",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "jia",
+        "zara"
+      ],
+      [
+        "kenji",
+        "luis",
+        "cleo"
+      ],
+      [
+        "mia",
+        "isla",
+        "ravi"
+      ],
+      [
+        "kenji",
+        "nico",
+        "luis"
+      ],
+      [
+        "noah",
+        "finn",
+        "tess"
+      ],
+      [
+        "leo",
+        "nico",
+        "sam"
+      ],
+      [
+        "noah",
+        "zara",
+        "ravi"
+      ],
+      [
+        "amara",
+        "isla",
+        "sam"
+      ],
+      [
+        "nico",
+        "jia",
+        "finn"
+      ],
+      [
+        "kenji",
+        "isla",
+        "cleo",
+        "tess"
+      ],
+      [
+        "amara",
+        "jia",
+        "ravi",
+        "finn"
+      ],
+      [
+        "leo",
+        "zara",
+        "cleo",
+        "tess"
+      ]
+    ],
+    "absences": [
+      {
+        "id": "amara",
+        "slot": 10
+      },
+      {
+        "id": "kenji",
+        "slot": 10
+      },
+      {
+        "id": "leo",
+        "slot": 10
+      },
+      {
+        "id": "mia",
+        "slot": 10
+      },
+      {
+        "id": "noah",
+        "slot": 10
+      }
+    ],
+    "stages": [],
+    "valid": false,
+    "errors": [],
+    "uncovered": [
+      10
+    ],
+    "shortages": [
+      {
+        "slot": 10,
+        "missingStaff": 1,
+        "missingBaristas": 1
+      }
+    ],
+    "counts": {
+      "mia": 2,
+      "leo": 2,
+      "amara": 3,
+      "kenji": 3,
+      "noah": 3,
+      "isla": 4,
+      "nico": 4,
+      "jia": 3,
+      "sam": 3,
+      "zara": 3,
+      "luis": 3,
+      "ravi": 3,
+      "cleo": 3,
+      "finn": 3,
+      "tess": 3
+    },
+    "assignments": 45,
+    "hours": 180,
+    "wages": null,
+    "deviation": null
+  }
+}
