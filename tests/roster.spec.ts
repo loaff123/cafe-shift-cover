@@ -115,6 +115,7 @@ test('keyboard controls, staff details and all three downloads', async ({ page }
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
+  await expect(page.getByText('Cached scenarios', { exact: true })).toBeVisible()
   await page.locator('.details summary').press('Enter')
   await expect(page.getByText('No cover · INFEASIBLE', { exact: true })).toBeVisible()
   await expect(page.getByText('Updated · OPTIMAL', { exact: true })).toBeVisible()

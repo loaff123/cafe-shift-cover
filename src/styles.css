@@ -267,7 +267,8 @@ dialog::backdrop { background: #2f292262 }
   .period-icon { width: 32px; height: 32px }
   .details { margin-top: 14px }
   summary { font-size: 14px; padding: 14px; gap: 8px }
-  summary b { display: none }
+  summary span { gap: 6px }
+  summary b { font-size: 11px; text-align: right }
   .details-body { padding: 0 14px 16px; font-size: 13px }
   .details-body :is(td,th) { padding-inline: 2px; font-size: 12px }
   .details-body :is(td,th):first-child { width: 32% }
